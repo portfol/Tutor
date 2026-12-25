@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:11:12+09:00",
+  "updatedAt": "2026-12-25T20:35:29+09:00",
   "source": "Naver Finance Mobile API (KRX real-time feed)",
   "notice": "KRX 정보데이터시스템(data.krx.co.kr)이 로그인 월을 도입하여 익명 직접조회가 불가함에 따라 KRX 실시간 시세를 공급받는 네이버 금융 모바일 API를 경유한다. 값 단위: 지수=pt, 환율=KRW, 투자자별 순매수=억원.",
   "indices": [
@@ -95,13 +95,13 @@
     {
       "name": "USD/KRW",
       "reutersCode": "FX_USDKRW",
-      "close": 1334.7,
-      "change": -3.8,
-      "changePct": -0.28,
+      "close": 1337.0,
+      "change": -1.5,
+      "changePct": -0.11,
       "date": "2026-12-24",
       "week": {
-        "change": -7.1,
-        "changePct": -0.53,
+        "change": -4.8,
+        "changePct": -0.36,
         "samples": 6
       }
     }
