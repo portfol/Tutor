@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:34:54+09:00",
+  "updatedAt": "2026-12-29T22:55:12+09:00",
   "source": "Naver Finance Mobile API (KRX real-time feed)",
   "notice": "KRX 정보데이터시스템(data.krx.co.kr)이 로그인 월을 도입하여 익명 직접조회가 불가함에 따라 KRX 실시간 시세를 공급받는 네이버 금융 모바일 API를 경유한다. 값 단위: 지수=pt, 환율=KRW, 투자자별 순매수=억원.",
   "indices": [
@@ -7,28 +7,28 @@
       "name": "KOSPI",
       "ticker": "1001",
       "naverCode": "KOSPI",
-      "close": 5236.61,
-      "change": 97.52,
-      "changePct": 1.9,
+      "close": 5238.44,
+      "change": 99.35,
+      "changePct": 1.93,
       "date": "2026-12-29",
-      "tradedAt": "2026-12-29T14:34:00+09:00",
-      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-29T20:15:00+09:00",
+      "marketStatus": "CLOSE",
       "prevClose": 5139.09,
       "open": 5181.18,
-      "high": 5239.13,
+      "high": 5239.77,
       "low": 5172.13,
       "high52w": 9385.59,
       "low52w": 4186.95,
       "dealTrend": {
         "bizdate": "20261229",
-        "foreign": -2404.0,
-        "personal": 5983.0,
-        "institutional": -3453.0,
+        "foreign": -4162.0,
+        "personal": 5238.0,
+        "institutional": -898.0,
         "unit": "억원"
       },
       "week": {
-        "change": -53.0,
-        "changePct": -1.0,
+        "change": -51.9,
+        "changePct": -0.98,
         "samples": 6
       }
     },
@@ -36,28 +36,28 @@
       "name": "KOSDAQ",
       "ticker": "2001",
       "naverCode": "KOSDAQ",
-      "close": 760.06,
-      "change": 22.36,
-      "changePct": 3.03,
+      "close": 761.8,
+      "change": 24.1,
+      "changePct": 3.27,
       "date": "2026-12-29",
-      "tradedAt": "2026-12-29T14:34:00+09:00",
-      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-29T20:15:00+09:00",
+      "marketStatus": "CLOSE",
       "prevClose": 737.7,
       "open": 741.53,
-      "high": 760.32,
+      "high": 761.8,
       "low": 741.34,
       "high52w": 1229.42,
       "low52w": 618.74,
       "dealTrend": {
         "bizdate": "20261229",
-        "foreign": 1751.0,
-        "personal": -1544.0,
-        "institutional": 65.0,
+        "foreign": 1676.0,
+        "personal": -1859.0,
+        "institutional": 459.0,
         "unit": "억원"
       },
       "week": {
-        "change": 0.87,
-        "changePct": 0.11,
+        "change": 2.61,
+        "changePct": 0.34,
         "samples": 6
       }
     },
@@ -65,12 +65,12 @@
       "name": "KOSPI 200",
       "ticker": "1028",
       "naverCode": "KPI200",
-      "close": 800.23,
-      "change": 15.28,
-      "changePct": 1.95,
+      "close": 800.17,
+      "change": 15.22,
+      "changePct": 1.94,
       "date": "2026-12-29",
-      "tradedAt": "2026-12-29T14:34:00+09:00",
-      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-29T20:15:00+09:00",
+      "marketStatus": "CLOSE",
       "prevClose": 784.95,
       "open": 792.01,
       "high": 800.85,
@@ -79,13 +79,13 @@
       "low52w": 600.67,
       "dealTrend": {
         "bizdate": "20261229",
-        "foreign": -1861.0,
-        "personal": 4302.0,
-        "institutional": -2356.0,
+        "foreign": -3605.0,
+        "personal": 3414.0,
+        "institutional": 327.0,
         "unit": "억원"
       },
       "week": {
-        "change": -13.72,
+        "change": -13.78,
         "changePct": -1.69,
         "samples": 6
       }
@@ -95,13 +95,13 @@
     {
       "name": "USD/KRW",
       "reutersCode": "FX_USDKRW",
-      "close": 1329.3,
-      "change": -10.7,
-      "changePct": -0.8,
+      "close": 1331.5,
+      "change": -8.5,
+      "changePct": -0.63,
       "date": "2026-12-29",
       "week": {
-        "change": -6.2,
-        "changePct": -0.46,
+        "change": -4.0,
+        "changePct": -0.3,
         "samples": 6
       }
     }
